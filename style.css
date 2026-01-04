@@ -1,0 +1,108 @@
+.ics {
+    border-left: 1px solid #c9cacb;
+    padding-left: 15px;
+}
+
+html,
+body {
+    position: relative;
+    height: 100%;
+}
+
+body {
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.swiper {
+    width: 100%;
+    height: 50vh;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.autoplay-progress {
+    position: absolute;
+    left: 0;
+    bottom: 16px;
+    z-index: 10;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #fff;
+}
+
+.autoplay-progress svg {
+    --progress: 0;
+    position: absolute;
+    left: 0;
+    top: 0px;
+    z-index: 10;
+    width: 100%;
+    height: 100%;
+    stroke-width: 4px;
+    stroke: #fff;
+    fill: none;
+    stroke-dashoffset: calc(125.6px * (1 - var(--progress)));
+    stroke-dasharray: 125.6;
+    transform: rotate(-90deg);
+}
+
+input {
+    border: 1px solid rgb(212, 212, 212);
+}
+
+.bg-b {
+    background-image: radial-gradient(45.81% 111.02% at 57.47% 14.48%, #383C46 0, #24282F 100%);
+}
+
+.bg-abb-b {
+    background-image: radial-gradient(93.01% 342.43% at 73.44% -11.25%, #2B90ED 0, #1B63ED 100%);
+}
+
+footer {
+    background-image: radial-gradient(45.81% 111.02% at 57.47% 14.48%, #383C46 0, #24282F 100%);
+}
+
+@media only screen and (min-width: 1024px) {
+
+    .btn {
+        display: flex;
+
+    }
+
+    .swiper {
+        height: 40vh;
+    }
+
+    .autoplay-progress {
+        top: 0;
+        margin-top: 10px;
+        left: 90%;
+    }
+
+    .sw {
+        top: 0;
+        bottom: 0;
+
+    }
+}
